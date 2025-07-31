@@ -1,0 +1,43 @@
+.login {
+  display: flex;
+  flex-direction: column; // stack vertically
+  width: 270px;           // set a width for the form container
+  gap: 12px;              // space between inputs and button
+  margin: 0 auto;
+  margin-top: 40px;         // center horizontally if needed
+  color: white;
+
+  p {
+  margin-bottom: 0px; // 👈 Decrease space under the text
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  font-size: 20px;
+  }
+
+  input {
+    padding: 12px 26px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+
+    &:focus {
+      border-color: #007bff;
+      outline: none;
+      box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+  }
+
+  button {
+    padding: 12px 16px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #0056b3;
+    }
+  }
+}

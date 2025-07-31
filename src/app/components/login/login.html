@@ -1,0 +1,7 @@
+<div class="login">
+  <p>Lutfen giris yapiniz:</p>
+  <input placeholder="Kullanıcı adı" type="text" (keyup)="keyUpHandler($event)">
+  <input placeholder="Şifre" type="password" (keyup)="keyUpHandler($event)">
+  <button (click)="girisYap()">Giriş Yap</button>
+  <button (click)="hesapOlustur()">Hesap Olustur</button>
+</div>
