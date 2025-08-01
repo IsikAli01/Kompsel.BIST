@@ -3,8 +3,8 @@ import { Info } from '../components/info/info';
 import { Login } from '../components/login/login';
 
 @Component({
+  standalone: false,
   selector: 'app-loginpage',
-  imports: [Info, Login],
   templateUrl: './loginpage.html',
   styleUrl: './loginpage.scss'
 })
@@ -13,3 +13,4 @@ export class Loginpage {
     'Turkiyenin en yeni ve en cok tecih edilen online bilgisayar alim satim platformuna hosgeldiniz!'
     );
 }
+

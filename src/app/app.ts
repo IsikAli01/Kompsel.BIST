@@ -2,10 +2,11 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Header } from './components/header/header';
 import { Loginpage } from './loginpage/loginpage';
+import { Login } from './components/login/login';
 
 @Component({
+  standalone: false,
   selector: 'app-root',
-  imports: [RouterOutlet, Header, Loginpage],
   templateUrl: './app.html',
   styles: [
     `

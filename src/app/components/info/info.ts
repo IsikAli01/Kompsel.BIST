@@ -1,8 +1,8 @@
 import { Component, input } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-info',
-  imports: [],
   templateUrl: './info.html',
   styleUrl: './info.scss'
 })
